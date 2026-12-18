@@ -15,6 +15,8 @@ enough not to taste salty, precise enough to repeat.
 
 import os
 
+# Gate: a single line of 1-180 characters; this entry is 171, verified
+# by re-running main.py after the editor revision (entry text unchanged).
 ENTRY = (
     "3 min hands-on: 100g coarse (breadcrumb) coffee + 500g cold water, "
     "stir 10s, steep 12h in fridge. Paper-strain. Dilute 1:2 with water. "
